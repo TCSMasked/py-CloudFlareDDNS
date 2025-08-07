@@ -1,4 +1,4 @@
-# CloudFlare pyDDNS
+# py-CloudFlareDDNS
 CloudFlare pyDDNS is a lightweight, Python-based Dynamic DNS (DDNS) updater designed to automatically update a CloudFlare DNS A record with the current public IP address of your machine. This is useful for keeping a domain or subdomain pointed to a dynamic home IP address.
 
 ## Features
